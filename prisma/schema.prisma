@@ -1,0 +1,57 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+  //output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+//Tabela Usuario, paciente ,medicos
+
+model User {
+
+  id Int @id @default(autoincrement())
+  id_exame String
+  nome_paciente String 
+  data_nascimento String
+  telefone String @unique
+  cidade String 
+  tipo Int  @default(3)
+  sexo String 
+  data_cadastro String
+  protocolo_id String 
+  cartao_sus String
+  
+}
+//Tabela funcionarios
+model Funcionarios {
+
+  id_funcionario Int @id @default(autoincrement())
+  tipo Int @default(1)
+  medico_responsavel String
+  especialidade_medica String
+  nome_funcionario String?
+  crm String?
+}
+
+//Tabela exames
+model Exames {
+
+id_exame Int @id @default(autoincrement())
+medico_responsavel String
+data_exame String
+data_entrega_resultado String
+resultado String
+status String
+observacoes String
+tipo Int @default(2)
+criado_em String
+atualizado_em String
+}
+
+
