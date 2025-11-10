@@ -1,7 +1,13 @@
 # Gerenciamento de Clínica
 
-Projeto backend desenvolvido com **NestJS** para gerenciamento básico de uma clínica médica.  
+Projeto backend desenvolvido com **NestJS** para gerenciamento básico de uma clínica médica.
+
 O sistema permite o **cadastro e controle de pacientes e funcionários**, com validações e banco de dados SQLite.
+
+> ⚠️ Este projeto ainda está em **fase de desenvolvimento**. Futuramente será necessário:
+>
+> - Ainda falta algumas coisas
+> - Relacionar tabelas de pacientes, funcionários e exames
 
 ---
 
